@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.coverage
+venv/
+.venv/
+
+# Local database (created on first run)
+BackEnd/instance/
+*.db
+
+# Android Studio
+.idea/
+*.iml
+.gradle/
+local.properties
+build/
+.DS_Store
