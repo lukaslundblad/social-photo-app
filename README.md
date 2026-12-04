@@ -32,10 +32,10 @@ revoked JWTs.
 
 ## My contribution
 
-My work was on the **backend**: the database model and relationships (friends, likes, comments), the API
+I mainly built the **backend**: the database model and relationships (friends, likes, comments), the API
 endpoints for the social features and the friends-only feed, and the pytest test suite in
-[`BackEnd/testDB.py`](BackEnd/testDB.py). **Arthur** built the **Android app** and also worked on the backend
-with me.
+[`BackEnd/testDB.py`](BackEnd/testDB.py). **Arthur** mainly built the **Android app**. We did a lot of pair
+programming on both parts.
 
 We also ran a usability test with five test users. The report (in Swedish) is in
 [`docs/usability-report-sv.pdf`](docs/usability-report-sv.pdf).
